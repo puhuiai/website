@@ -2,7 +2,7 @@
 
 # 普惠AI 产品中心：AI Agent、提示词引擎与效率工具下载
 
-普惠AI 产品中心集中展示和发布自研 AI 工具，包括 AI Agent 规范监视器、中文提示词拆解引擎、来电拦截助手和 Windows AI 工作台。所有产品提供 GitHub Releases 下载入口与 Issues 反馈渠道。
+普惠AI 产品中心集中展示和发布自研 AI 工具，包括 AI Agent 规范监视器、中文提示词拆解引擎、来电拦截助手、Windows AI 工作台和本机多智能体桌面工具。所有产品提供 GitHub Releases 下载入口与 Issues 反馈渠道。
 
 **在线访问：** https://puhuiai.github.io/website/
 
@@ -14,12 +14,13 @@
 | 猫盾 Maodun | Windows | AI Agent 规范监视与权限治理 | [maodun](https://github.com/puhuiai/maodun) |
 | 普惠AI 指令拆解引擎 | Windows / CLI | 中文需求拆解与提示词生成 | [puhuiai-fanrenge](https://github.com/puhuiai/puhuiai-fanrenge) |
 | 龙虾 Pro LobsterPro | Windows | AI Agent 桌面工作台 | [lobsterpro3](https://github.com/puhuiai/lobsterpro3) |
+| EveryMatch | Windows | 本机多智能体桌面工具，先生成方案再执行 | [everymatch](https://github.com/puhuiai/everymatch) |
 
 ## 页面结构
 
 [index.html](index.html) 是可直接由 GitHub Pages 发布的单文件下载中心。页面包含：
 
-- 产品锚点：`#lanjiebao`、`#maodun`、`#fanrenge`、`#lobsterpro`
+- 产品锚点：`#lanjiebao`、`#fanrenge`、`#maodun`、`#lobsterpro`、`#everymatch`
 - 最新版下载按钮
 - 每个产品的 GitHub 说明与反馈入口
 - 搜索引擎与社交分享元数据
